@@ -172,7 +172,7 @@ const day=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).t
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const vno=id=>'HK-'+String(id).slice(-5).toUpperCase();
 const hash=s=>{let a=3735928559,b=1103547991;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}a=Math.imul(a^a>>>16,2246822507)^Math.imul(b^b>>>13,3266489909);b=Math.imul(b^b>>>16,2246822507)^Math.imul(a^a>>>13,3266489909);return(4294967296*(2097151&b)+(a>>>0)).toString(36)};
-const USERS={evergreen:{h:'xfb9dmxs9c',name:'Evergreen',role:'s'},nahid:{h:'n2bf7f81e6',name:'Nahid',role:'v'}};
+const USERS={evergreen:{h:'x7tooeuqkl',name:'Evergreen',role:'s'},nahid:{h:'n2bf7f81e6',name:'Nahid',role:'v'}};
 const label={pending:'অপেক্ষমাণ',approved:'অনুমোদিত',returned:'ফেরত এসেছে'};
 document.querySelectorAll('.lg').forEach(i=>i.src=LOGO);
 const SB=SB_URL&&SB_KEY;
